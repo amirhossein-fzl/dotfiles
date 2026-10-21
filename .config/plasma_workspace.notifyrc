@@ -1,0 +1,6 @@
+[Event/exitkde]
+Action=Sound
+Sound=desktop-logoff
+
+[Event/startkde]
+Action=Sound
