@@ -1,0 +1,20 @@
+[settings]
+install_dir = "~/.local/bin"
+
+[[tools]]
+name = "hlsgrab"
+repo = "amirhossein-fzl/hlsgrab"
+binary_name = "hlsgrab"
+version = "v0.2.0"
+
+[[tools]]
+name = "passz"
+repo = "amirhossein-fzl/passz"
+binary_name = "passz"
+version = "v0.0-beta.1"
+
+[[tools]]
+name = "warp-plus"
+repo = "bepass-org/warp-plus"
+binary_name = "warp-plus"
+version = "v1.2.6"
