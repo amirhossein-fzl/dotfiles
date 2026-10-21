@@ -1,0 +1,77 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "icon_theme": "Material Icon Theme",
+  "cursor_animation": {
+    "enabled": true,
+
+  },
+  "buffer_font_weight": 400.0,
+  "buffer_font_family": "Cascadia Code PL",
+  "vim_mode": false,
+  "which_key": {
+    "enabled": false
+  },
+  "autosave": "on_focus_change",
+  "focus_follows_mouse": {
+    "enabled": false
+  },
+  "centered_layout": {
+    "right_padding": 0.2,
+    "left_padding": 0.2
+  },
+  "bottom_dock_layout": "contained",
+  "tab_bar": {
+    "show_pinned_tabs_in_separate_row": false,
+    "show_tab_bar_buttons": true,
+    "show_nav_history_buttons": false
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": false
+  },
+  "title_bar": {
+    "show_menus": false,
+    "show_user_menu": true,
+    "show_sign_in": true,
+    "show_branch_status_icon": false
+  },
+  "agent": {
+    "button": true,
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "project_panel": {
+    "hide_root": true,
+    "git_status_indicator": false,
+    "scrollbar": {
+      "horizontal_scroll": true
+    },
+    "bold_folder_labels": false,
+    "folder_indicator": "both",
+    "file_icons": true,
+    "entry_spacing": "comfortable",
+    "title_tooltip_delay": "default",
+    "dock": "left"
+  },
+  "terminal": {
+    "font_family": "Cascadia Mono PL"
+  },
+  "show_edit_predictions": true,
+  "server_url": "https://zed.dev",
+  "proxy": "socks5://127.0.0.1:8443",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark",
+  },
+}
