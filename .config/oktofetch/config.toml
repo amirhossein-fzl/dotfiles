@@ -18,3 +18,9 @@ name = "warp-plus"
 repo = "bepass-org/warp-plus"
 binary_name = "warp-plus"
 version = "v1.2.6"
+
+[[tools]]
+name = "duiker"
+repo = "mrorigo/duiker"
+binary_name = "duiker"
+version = "v0.1.1"
