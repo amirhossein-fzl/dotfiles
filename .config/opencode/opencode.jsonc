@@ -5,6 +5,11 @@
     "context-mode"
   ],
   "mcp": {
+    "nuxt": {
+      "type": "remote",
+      "url": "https://nuxt.com/mcp",
+      "enabled": true
+    },
     "playwright": {
       "type": "local",
       "enabled": true,
